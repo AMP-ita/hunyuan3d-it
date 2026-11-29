@@ -555,5 +555,21 @@ window.HY_DICT = {
   "收起": "Comprimi",
   "使用WASD键移动": "Usa i tasti WASD per muoverti",
   "单击并拖拽鼠标环顾四周": "Clicca e trascina col mouse per guardarti intorno",
-  "生成中，请稍候": "Generazione in corso, attendi"
+  "生成中，请稍候": "Generazione in corso, attendi",
+  "图片加载中": "Caricamento immagine",
+  "模型生成": "Generazione modello",
+  "暂无模型": "Nessun modello",
+  "从右侧资产列表选择，或上传本地模型": "Scegli dall'elenco degli asset a destra o carica un modello locale",
+  "输入高模（AI高模、扫描资产等）进行智能拓扑，一键生成布线规整、符合专业美术标准的低模，面数可灵活调节，支持三角面与四边面输出": "Fornisci un modello high-poly (high-poly generati con AI, asset scansionati, ecc.) per la retopologia intelligente: con un clic ottieni un low-poly con topologia pulita e conforme agli standard artistici professionali, numero di facce regolabile e output a triangoli o quad",
+  "支持高模生成与图生低模，从文本或图片直接得到 3D 模型": "Generazione high-poly e immagine in low-poly: ottieni un modello 3D direttamente da testo o immagine",
+  "高模生成：快速生成丰富细节的高模，支持端到端几何+纹理生成": "Generazione high-poly: crea rapidamente modelli high-poly ricchi di dettagli, con generazione end-to-end di geometria e texture",
+  "图生低模：输入图片，直接生成符合美术规范的低模，方便快捷": "Immagine in low-poly: da un'immagine genera direttamente un low-poly conforme agli standard artistici, in modo semplice e veloce",
+  "通过单图/多图生成PBR质感纹理模型": "Genera modelli con texture PBR da una o più immagini",
+  "纹理贴图分辨率": "Risoluzione delle texture",
+  "去光处理": "Rimozione dell'illuminazione",
+  "无缝贴图": "Texture senza cuciture",
+  "减少原生贴图的光照影响，保留表面肌理，更符合PBR美术标准": "Riduce l'illuminazione impressa nelle texture originali mantenendo la grana delle superfici, più aderente agli standard artistici PBR",
+  "贴图更统一，纹理无接缝": "Texture più uniformi e senza cuciture",
+  "图片数量": "Numero di immagini",
+  "一键转3D": "Converti in 3D con un clic"
 };

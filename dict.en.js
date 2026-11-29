@@ -555,5 +555,21 @@ window.HY_DICT_EN = {
   "收起": "Collapse",
   "使用WASD键移动": "Use WASD to move",
   "单击并拖拽鼠标环顾四周": "Click and drag to look around",
-  "生成中，请稍候": "Generating, please wait"
+  "生成中，请稍候": "Generating, please wait",
+  "图片加载中": "Loading image",
+  "模型生成": "Model generation",
+  "暂无模型": "No models yet",
+  "从右侧资产列表选择，或上传本地模型": "Pick one from the asset list on the right, or upload a local model",
+  "输入高模（AI高模、扫描资产等）进行智能拓扑，一键生成布线规整、符合专业美术标准的低模，面数可灵活调节，支持三角面与四边面输出": "Input a high-poly model (AI high-poly, scanned assets, etc.) for smart retopology: get a low-poly with clean topology that meets professional art standards in one click, with adjustable face count and triangle or quad output",
+  "支持高模生成与图生低模，从文本或图片直接得到 3D 模型": "High-poly generation and image to low-poly: get a 3D model straight from text or an image",
+  "高模生成：快速生成丰富细节的高模，支持端到端几何+纹理生成": "High-poly generation: quickly create highly detailed high-poly models, with end-to-end geometry and texture generation",
+  "图生低模：输入图片，直接生成符合美术规范的低模，方便快捷": "Image to low-poly: generate a low-poly that meets art standards straight from an image, quick and easy",
+  "通过单图/多图生成PBR质感纹理模型": "Generate PBR-textured models from one or more images",
+  "纹理贴图分辨率": "Texture resolution",
+  "去光处理": "Delighting",
+  "无缝贴图": "Seamless textures",
+  "减少原生贴图的光照影响，保留表面肌理，更符合PBR美术标准": "Reduces baked-in lighting in the original textures while keeping surface detail, closer to PBR art standards",
+  "贴图更统一，纹理无接缝": "More uniform textures with no seams",
+  "图片数量": "Number of images",
+  "一键转3D": "Convert to 3D in one click"
 };
