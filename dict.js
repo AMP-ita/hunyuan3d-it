@@ -571,5 +571,12 @@ window.HY_DICT = {
   "减少原生贴图的光照影响，保留表面肌理，更符合PBR美术标准": "Riduce l'illuminazione impressa nelle texture originali mantenendo la grana delle superfici, più aderente agli standard artistici PBR",
   "贴图更统一，纹理无接缝": "Texture più uniformi e senza cuciture",
   "图片数量": "Numero di immagini",
-  "一键转3D": "Converti in 3D con un clic"
+  "一键转3D": "Converti in 3D con un clic",
+  "请输入想要生成的内容，建议聚焦单一主体。例如：一只尾巴卷曲的棕色猫咪雕塑，卡通风格": "Descrivi cosa vuoi generare. Meglio con un solo soggetto. Esempio: scultura di un gatto marrone con la coda arricciata, stile cartoon",
+  "纹理风格": "Stile texture",
+  "通用": "Generico",
+  "石雕": "Scultura in pietra",
+  "青花瓷": "Porcellana bianca e blu",
+  "中国风": "Stile cinese",
+  "赛博朋克": "Cyberpunk"
 };

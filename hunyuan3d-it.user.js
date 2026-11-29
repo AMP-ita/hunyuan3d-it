@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Hunyuan 3D Translator (EN/IT)
 // @namespace    https://github.com/amp-ita/hunyuan3d-it
-// @version      1.3.18
+// @version      1.3.19
 // @description  Translates the 3d.hunyuan.tencent.com interface into English or Italian (built-in dictionary, Chrome's on-device translator as fallback). Alt+Shift+L switches language.
 // @author       Ares9323
 // @match        https://3d.hunyuan.tencent.com/*
@@ -641,7 +641,14 @@ window.HY_DICT = {
   "减少原生贴图的光照影响，保留表面肌理，更符合PBR美术标准": "Riduce l'illuminazione impressa nelle texture originali mantenendo la grana delle superfici, più aderente agli standard artistici PBR",
   "贴图更统一，纹理无接缝": "Texture più uniformi e senza cuciture",
   "图片数量": "Numero di immagini",
-  "一键转3D": "Converti in 3D con un clic"
+  "一键转3D": "Converti in 3D con un clic",
+  "请输入想要生成的内容，建议聚焦单一主体。例如：一只尾巴卷曲的棕色猫咪雕塑，卡通风格": "Descrivi cosa vuoi generare. Meglio con un solo soggetto. Esempio: scultura di un gatto marrone con la coda arricciata, stile cartoon",
+  "纹理风格": "Stile texture",
+  "通用": "Generico",
+  "石雕": "Scultura in pietra",
+  "青花瓷": "Porcellana bianca e blu",
+  "中国风": "Stile cinese",
+  "赛博朋克": "Cyberpunk"
 };
 
 // Dictionary Chinese -> English. Keys must match dict.js; add entries to both.
@@ -1217,7 +1224,14 @@ window.HY_DICT_EN = {
   "减少原生贴图的光照影响，保留表面肌理，更符合PBR美术标准": "Reduces baked-in lighting in the original textures while keeping surface detail, closer to PBR art standards",
   "贴图更统一，纹理无接缝": "More uniform textures with no seams",
   "图片数量": "Number of images",
-  "一键转3D": "Convert to 3D in one click"
+  "一键转3D": "Convert to 3D in one click",
+  "请输入想要生成的内容，建议聚焦单一主体。例如：一只尾巴卷曲的棕色猫咪雕塑，卡通风格": "Describe what you want to generate. A single main subject works best. Example: a brown cat sculpture with a curled tail, cartoon style",
+  "纹理风格": "Texture style",
+  "通用": "General",
+  "石雕": "Stone carving",
+  "青花瓷": "Blue and white porcelain",
+  "中国风": "Chinese style",
+  "赛博朋克": "Cyberpunk"
 };
 
 (() => {

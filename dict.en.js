@@ -571,5 +571,12 @@ window.HY_DICT_EN = {
   "减少原生贴图的光照影响，保留表面肌理，更符合PBR美术标准": "Reduces baked-in lighting in the original textures while keeping surface detail, closer to PBR art standards",
   "贴图更统一，纹理无接缝": "More uniform textures with no seams",
   "图片数量": "Number of images",
-  "一键转3D": "Convert to 3D in one click"
+  "一键转3D": "Convert to 3D in one click",
+  "请输入想要生成的内容，建议聚焦单一主体。例如：一只尾巴卷曲的棕色猫咪雕塑，卡通风格": "Describe what you want to generate. A single main subject works best. Example: a brown cat sculpture with a curled tail, cartoon style",
+  "纹理风格": "Texture style",
+  "通用": "General",
+  "石雕": "Stone carving",
+  "青花瓷": "Blue and white porcelain",
+  "中国风": "Chinese style",
+  "赛博朋克": "Cyberpunk"
 };
