@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Hunyuan 3D Translator (EN/IT)
 // @namespace    https://github.com/amp-ita/hunyuan3d-it
-// @version      1.3.19
+// @version      1.3.20
 // @description  Translates the 3d.hunyuan.tencent.com interface into English or Italian (built-in dictionary, Chrome's on-device translator as fallback). Alt+Shift+L switches language.
 // @author       Ares9323
 // @match        https://3d.hunyuan.tencent.com/*
@@ -648,7 +648,15 @@ window.HY_DICT = {
   "石雕": "Scultura in pietra",
   "青花瓷": "Porcellana bianca e blu",
   "中国风": "Stile cinese",
-  "赛博朋克": "Cyberpunk"
+  "赛博朋克": "Cyberpunk",
+  "开启": "Attiva",
+  "模型版本": "Versione modello",
+  "该模型版本已下线，不支持重新生成": "Questa versione del modello non è più disponibile e non può essere rigenerata",
+  "效果不理想": "Risultato insoddisfacente",
+  "开启后在几何生成后自动绘制纹理，直接输出带纹理的高模；关闭则仅生成几何白模": "Se attivo, dopo la geometria vengono applicate automaticamente le texture e si ottiene subito il modello high-poly con texture; se disattivo si genera solo la geometria senza texture",
+  "预计剩余%d秒": "Circa %d secondi rimanenti",
+  "预计剩余%d分%d秒": "Circa %d min %d s rimanenti",
+  "抱歉，您提交的任务过多，请稍后再试": "Spiacenti, hai inviato troppe attività. Riprova più tardi"
 };
 
 // Dictionary Chinese -> English. Keys must match dict.js; add entries to both.
@@ -1231,7 +1239,15 @@ window.HY_DICT_EN = {
   "石雕": "Stone carving",
   "青花瓷": "Blue and white porcelain",
   "中国风": "Chinese style",
-  "赛博朋克": "Cyberpunk"
+  "赛博朋克": "Cyberpunk",
+  "开启": "On",
+  "模型版本": "Model version",
+  "该模型版本已下线，不支持重新生成": "This model version has been retired and can't be regenerated",
+  "效果不理想": "Unsatisfactory result",
+  "开启后在几何生成后自动绘制纹理，直接输出带纹理的高模；关闭则仅生成几何白模": "When on, textures are painted automatically after the geometry is generated, giving a textured high-poly model right away; when off, only the untextured geometry is generated",
+  "预计剩余%d秒": "About %d seconds left",
+  "预计剩余%d分%d秒": "About %d min %d s left",
+  "抱歉，您提交的任务过多，请稍后再试": "Sorry, you've submitted too many tasks. Please try again later"
 };
 
 (() => {

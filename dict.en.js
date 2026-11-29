@@ -578,5 +578,13 @@ window.HY_DICT_EN = {
   "石雕": "Stone carving",
   "青花瓷": "Blue and white porcelain",
   "中国风": "Chinese style",
-  "赛博朋克": "Cyberpunk"
+  "赛博朋克": "Cyberpunk",
+  "开启": "On",
+  "模型版本": "Model version",
+  "该模型版本已下线，不支持重新生成": "This model version has been retired and can't be regenerated",
+  "效果不理想": "Unsatisfactory result",
+  "开启后在几何生成后自动绘制纹理，直接输出带纹理的高模；关闭则仅生成几何白模": "When on, textures are painted automatically after the geometry is generated, giving a textured high-poly model right away; when off, only the untextured geometry is generated",
+  "预计剩余%d秒": "About %d seconds left",
+  "预计剩余%d分%d秒": "About %d min %d s left",
+  "抱歉，您提交的任务过多，请稍后再试": "Sorry, you've submitted too many tasks. Please try again later"
 };
